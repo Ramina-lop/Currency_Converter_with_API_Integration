@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MoniEx — валютный конвертер</title>
+  <meta name="description" content="Конвертер валют на основе ExchangeRate-API">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+<header class="header">
+  <div class="container header__row">
+    <a href="#top" class="logo">MoniEx <span>/ валютный конвертер</span></a>
+    <nav id="nav" class="nav" aria-label="Основная навигация">
+      <button class="tab is-active" data-view="converter">Конвертер</button>
+      <button class="tab" data-view="chart">График и заметки</button>
+    </nav>
+    <button id="themeBtn" class="icon-btn" aria-label="Переключить тему">🌙</button>
+    <button id="burger" class="icon-btn burger" aria-label="Меню" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main class="container" id="top">
+  <p id="greeting" class="greeting"></p>
+
+  <section id="converter" class="view">
+    <h1>Сомы — в любую валюту.</h1>
+    <p class="muted">Быстрый пересчёт сома и популярных валют</p>
+    <article class="card grid-2">
+      <form id="form" novalidate>
+        <label for="amount">Сумма</label>
+        <div class="field"><input id="amount" type="text" inputmode="decimal" value="1000" autocomplete="off"><span id="amountCur">KGS</span></div>
+        <p id="amountError" class="error" role="alert"></p>
+        <div id="quick" class="chips"></div>
+        <div class="pair">
+          <div><label for="from">Из какой</label><select id="from"></select></div>
+          <button type="button" id="swap" class="swap" aria-label="Поменять валюты">⇄</button>
+          <div><label for="to">В какую</label><select id="to"></select></div>
+        </div>
+        <p class="hint">Доступны USD, EUR, GBP, KGS, RUB, TRY, CNY, JPY, CHF, AED, KZT</p>
+        <button class="btn" type="submit">Конвертировать</button>
+      </form>
+      <aside class="result" aria-live="polite">
+        <small>ВЫ ПОЛУЧИТЕ</small>
+        <p class="big"><span id="resultValue">—</span> <span id="resultCur"></span></p>
+        <p class="muted" id="resultFor"></p>
+        <p><b id="rateText"></b></p>
+        <p class="hint" id="updated"></p>
+        <p id="loader" class="loader" hidden>Загрузка курса…</p>
+        <div id="apiError" class="error-box" hidden><span id="apiErrorText"></span> <button id="retry" class="link">Повторить</button></div>
+        <p class="hint">Справочный курс. Банк может применять свой курс и комиссию.</p>
+      </aside>
+    </article>
+
+    <article class="card">
+      <div class="row-between"><h2>Последние переводы</h2><button id="clearHistory" class="link">Очистить</button></div>
+      <ul id="history" class="history"></ul>
+    </article>
+  </section>
+
+  <section id="chart" class="view" hidden>
+    <h1>Курс меняется. Цели остаются.</h1>
+    <p class="muted">Следите за валютой и планируйте важное</p>
+    <div class="grid-chart">
+      <article class="card">
+        <h2>Динамика курса</h2>
+        <div id="pairTabs" class="chips"></div>
+        <p class="big2" id="chartValue"></p>
+        <p class="hint" id="chartCaption"></p>
+        <div id="bars" class="bars"></div>
+        <p class="hint">7 дней · демо-данные, последний столбец — реальный курс</p>
+      </article>
+      <article class="card">
+        <h2>Мои валютные заметки</h2>
+        <p class="muted small">Сохраните цель — сумму в сомах посчитаем за вас.</p>
+        <form id="noteForm" novalidate>
+          <label for="noteTitle">Название заметки или цели</label>
+          <input id="noteTitle" type="text" placeholder="Поездка в Астану">
+          <div class="pair2">
+            <div><label for="noteAmount">Сумма</label><input id="noteAmount" type="text" inputmode="decimal" placeholder="100000"></div>
+            <div><label for="noteCur">Валюта</label><select id="noteCur"></select></div>
+          </div>
+          <p id="noteError" class="error" role="alert"></p>
+          <button class="btn" type="submit">Сохранить заметку</button>
+        </form>
+        <small id="notesCount" class="hint"></small>
+        <ul id="notes" class="notes"></ul>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="footer container">
+  <p>Просто, быстро и без регистрации.</p>
+  <p>MoniEx · Ramina Zununova, SCA-25B, IT&Bussines College Ala-Too ·
+     <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a></p>
+</footer>
+<button id="toTop" class="to-top" aria-label="Наверх" hidden>↑</button>
+</body>
+</html>
