@@ -42,9 +42,9 @@ Enter an amount, choose two currencies, press "Конвертировать" to 
 ## Deployment
 GitHub → Settings → Pages → Deploy from branch `main` / root.
 
-- GitHub Repository: `<paste link here>`
-- Live Website: `<https://ramina-lop.github.io/Currency_Converter_with_API_Integration/>`
-- Figma: `<https://www.figma.com/design/lpOmcwTidaWKT5yNZw2YrN/Untitled?node-id=0-1&t=QUH9GAE6zlmUoSh0-1>`
+- GitHub Repository: `https://github.com/Ramina-lop/Currency_Converter_with_API_Integration.git`
+- Live Website: `https://ramina-lop.github.io/Currency_Converter_with_API_Integration/`
+- Figma: `https://www.figma.com/design/lpOmcwTidaWKT5yNZw2YrN/Untitled?node-id=0-1&t=QUH9GAE6zlmUoSh0-1`
 
 ## Author
-Ramina Zununova — Group SCA-25B, Ala-Too International University
+Ramina Zununova — Group SCA-25B, IT&BUSSINES College Ala-Too
