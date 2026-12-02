@@ -34,7 +34,7 @@ assets/favicon.svg
 ```
 
 ## Installation / How to Run
-ES Modules do not work from `file://`. Use VS Code + **Live Server** extension → right click `index.html` → "Open with Live Server".
+ES Modules work from `https://ramina-lop.github.io/Currency_Converter_with_API_Integration/`. Or use VS Code + **Live Server** extension → right click `index.html` → "Open with Live Server".
 
 ## How to Use
 Enter an amount, choose two currencies, press "Конвертировать" to save the result to history.
