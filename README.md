@@ -34,7 +34,7 @@ assets/favicon.svg
 ```
 
 ## Installation / How to Run
-ES Modules work from `https://ramina-lop.github.io/Currency_Converter_with_API_Integration/`. Or use VS Code + **Live Server** extension → right click `index.html` → "Open with Live Server".
+ES Modules do not work from `https://`. Use VS Code + **Live Server** extension → right click `index.html` → "Open with Live Server".
 
 ## How to Use
 Enter an amount, choose two currencies, press "Конвертировать" to save the result to history.
@@ -43,8 +43,8 @@ Enter an amount, choose two currencies, press "Конвертировать" to 
 GitHub → Settings → Pages → Deploy from branch `main` / root.
 
 - GitHub Repository: `<paste link here>`
-- Live Website: `<paste link here>`
-- Figma: `<paste link here>`
+- Live Website: `<https://ramina-lop.github.io/Currency_Converter_with_API_Integration/>`
+- Figma: `<https://www.figma.com/design/lpOmcwTidaWKT5yNZw2YrN/Untitled?node-id=0-1&t=QUH9GAE6zlmUoSh0-1>`
 
 ## Author
 Ramina Zununova — Group SCA-25B, Ala-Too International University
